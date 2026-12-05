@@ -1,8 +1,8 @@
-﻿{
-    "version":  "26.12.5.1",
-    "isMandatory":  false,
-    "url":  "https://github.com/OddayFw/almoutmad-desktop-updates/releases/download/v26.12.5.1/AlMoutmad_Desktop_Update.zip",
-    "sizeBytes":  10681113,
-    "sha256":  "7f24ff94a8fdae09a6418e19013c62527488f3b3848ba6fd4afce6ecfe3c37e9",
-    "notes":  "تحديث واجهات نسخة الشبكات / تحديث المنيو الئكي / حل مشكلة التحديثات الجديدة / رفع كفائة نقطة البيع  "
+{
+  "version": "26.12.5.1",
+  "isMandatory": false,
+  "url": "https://almoutmad-license-server.almoutmad-erp-odday-fw.workers.dev/api/updates/download?u=https://github.com/OddayFw/almoutmad-desktop-updates/releases/download/v26.12.5.1/AlMoutmad_Desktop_Update.zip",
+  "sizeBytes": 10681113,
+  "sha256": "7f24ff94a8fdae09a6418e19013c62527488f3b3848ba6fd4afce6ecfe3c37e9",
+  "notes": "تحديث واجهات نسخة الشبكات / تحديث المنيو الذكي / حل مشكلة التحديثات الجديدة / رفع كفاءة نقطة البيع"
 }
