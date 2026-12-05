@@ -2,7 +2,7 @@
   "version": "26.12.5.1",
   "isMandatory": false,
   "url": "https://almoutmad-license-server.almoutmad-erp-odday-fw.workers.dev/api/updates/download?u=https://github.com/OddayFw/almoutmad-desktop-updates/releases/download/v26.12.5.1/AlMoutmad_Desktop_Update.zip",
-  "sizeBytes": 10681113,
-  "sha256": "7f24ff94a8fdae09a6418e19013c62527488f3b3848ba6fd4afce6ecfe3c37e9",
+  "sizeBytes": 10912993,
+  "sha256": "0acd9b45310ad4008a1b14a8afbcb03f47d9a0cbb797a3f0f62f24d4bd853354",
   "notes": "تحديث واجهات نسخة الشبكات / تحديث المنيو الذكي / حل مشكلة التحديثات الجديدة / رفع كفاءة نقطة البيع"
 }
