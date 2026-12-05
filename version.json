@@ -1,8 +1,8 @@
 {
-    "version":  "26.12.5.2",
+    "version":  "26.12.5.4",
     "isMandatory":  false,
-    "url":  "https://almoutmad-license-server.almoutmad-erp-odday-fw.workers.dev/api/updates/download?u=https://github.com/OddayFw/almoutmad-desktop-updates/releases/download/v26.12.5.2/AlMoutmad_Desktop_Update.zip",
-    "sizeBytes":  10922735,
-    "sha256":  "0b09064f44f94c8c9543b4b2cc915f85d4278d6a7c40505cb42b36599737484f",
-    "notes":  "تحسينات في الأداء، إصلاح التقاط IP الشبكة، ودعم استكمال التحديث التلقائي."
+    "url":  "https://almoutmad-license-server.almoutmad-erp-odday-fw.workers.dev/api/updates/download?u=https://github.com/OddayFw/almoutmad-desktop-updates/releases/download/v26.12.5.4/AlMoutmad_Desktop_Update.zip",
+    "sizeBytes":  10928383,
+    "sha256":  "af9f837306e7ba25647d524771664df4506ed7a5669ec3642e39e472f93ce3a4",
+    "notes":  "تحديث واجهات النظام، تحسينات التثبيت والتحديث الذاتي للـ API، ورفع كفاءة نقطة البيع."
 }
