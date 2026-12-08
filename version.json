@@ -1,8 +1,8 @@
 {
-    "version":  "26.12.7.1",
+    "version":  "26.12.8.1",
     "isMandatory":  false,
-    "url":  "https://almoutmad-license-server.almoutmad-erp-odday-fw.workers.dev/api/updates/download?u=https://github.com/OddayFw/almoutmad-desktop-updates/releases/download/v26.12.7.1/AlMoutmad_Desktop_Update.zip",
-    "sizeBytes":  9680250,
-    "sha256":  "e38c49fc6cb61b2e2b2b13076093187f9bd5c406dc80053c6f0a3bd8e2a442cb",
+    "url":  "https://almoutmad-license-server.almoutmad-erp-odday-fw.workers.dev/api/updates/download?u=https://github.com/OddayFw/almoutmad-desktop-updates/releases/download/v26.12.8.1/AlMoutmad_Desktop_Update.zip",
+    "sizeBytes":  9850884,
+    "sha256":  "aabd364ca7aa6fb580b1f52667c344be44a5c64f8da8ed8cbc3a18a2e82f4527",
     "notes":  "تحديث واجهات النظام، تحسينات التثبيت والتحديث الذاتي، ورفع كفاءة نقطة البيع."
 }
