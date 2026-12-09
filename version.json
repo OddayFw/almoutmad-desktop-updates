@@ -1,8 +1,8 @@
 {
-    "version":  "26.12.8.6",
+    "version":  "26.12.8.7",
     "isMandatory":  false,
-    "url":  "https://almoutmad-license-server.almoutmad-erp-odday-fw.workers.dev/api/updates/download?u=https://github.com/OddayFw/almoutmad-desktop-updates/releases/download/v26.12.8.6/AlMoutmad_Desktop_Update.zip",
-    "sizeBytes":  9850980,
-    "sha256":  "ec76f88fc71144c097510ed4b5270d915dc09afa799ab2d1a209e14d5d9702e5",
+    "url":  "https://almoutmad-license-server.almoutmad-erp-odday-fw.workers.dev/api/updates/download?u=https://github.com/OddayFw/almoutmad-desktop-updates/releases/download/v26.12.8.7/AlMoutmad_Desktop_Update.zip",
+    "sizeBytes":  9851969,
+    "sha256":  "955bcb21b29fa5c70ffa9cfaeab44082f041b73970c640b5b0050cad8db24458",
     "notes":  "تحديث واجهات النظام، عزل سيرفر الـ API نهائياً، وإضافة مركز الإصلاح الشامل مع اختصار سطح المكتب."
 }
