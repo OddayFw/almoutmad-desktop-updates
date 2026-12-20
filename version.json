@@ -1,9 +1,9 @@
 {
-    "version":  "26.12.20.3",
+    "version":  "26.12.20.4",
     "isMandatory":  false,
-    "url":  "https://almoutmad-license-server.almoutmad-erp-odday-fw.workers.dev/api/updates/download?u=https%3A%2F%2Fgithub.com%2FOddayFw%2Falmoutmad-desktop-updates%2Freleases%2Fdownload%2Fv26.12.20.3%2FAlMoutmad_Desktop_Update.zip",
+    "url":  "https://almoutmad-license-server.almoutmad-erp-odday-fw.workers.dev/api/updates/download?u=https%3A%2F%2Fgithub.com%2FOddayFw%2Falmoutmad-desktop-updates%2Freleases%2Fdownload%2Fv26.12.20.4%2FAlMoutmad_Desktop_Update.zip",
     "baseUrl":  "https://almoutmad-license-server.almoutmad-erp-odday-fw.workers.dev/api/updates/download?u=https%3A%2F%2Fgithub.com%2FOddayFw%2Falmoutmad-desktop-updates%2Freleases%2Fdownload%2Fv26.12.20.1%2FAlMoutmad_Desktop_Base.zip",
-    "sizeBytes":  9752327,
-    "sha256":  "1f09592f2432b3b79e44083cf486e5c466dc214dfcb0af8d925e0483c4dfc5c6",
+    "sizeBytes":  9753396,
+    "sha256":  "f792ad2c854f8530a2a80489c46c8584209f6cc277d38d7712f0430f1289f613",
     "notes":  "تحديث واجهات النظام، تحسينات نقاط البيع والفواتير، وتحديث مركز الإصلاح الشامل Pro v4.1."
 }
