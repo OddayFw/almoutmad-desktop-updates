@@ -1,11 +1,11 @@
 {
-  "version": "v1.0",
+  "version": "v1.1",
   "tier": "3B",
-  "fileName": "AlMoutmad_AI_3B_v1.0_Q4_K_M.gguf",
+  "fileName": "AlMoutmad_AI_3B_v1.1_Q4_K_M.gguf",
   "quantization": "Q4_K_M",
   "sizeBytes": 1929911072,
   "sizeGb": 1.8,
-  "sha256": "a9dbf1ca839e8cd29449d317775c40f64e68737e7d1d186ddc34fa7b3abfa653",
+  "sha256": "526cb08ef9707c1558fe11b1927b5fc9a29034de703542a470d3a8ffca708822",
   "minRamGb": 8,
-  "downloadUrl": "https://github.com/OddayFw/almoutmad-desktop-updates/releases/download/ai-v1.0/AlMoutmad_AI_3B_v1.0_Q4_K_M.gguf"
+  "downloadUrl": "https://github.com/OddayFw/almoutmad-desktop-updates/releases/download/ai-v1.1/AlMoutmad_AI_3B_v1.1_Q4_K_M.gguf"
 }
